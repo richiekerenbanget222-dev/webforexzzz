@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Volunteer - Forex Vision</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7f8;
+      color: #333;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+    }
+    .logo {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      height: 60px;
+      width: 60px;
+    }
+    nav {
+      margin-top: 15px;
+    }
+    nav a {
+      margin: 0 15px;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+    nav a:hover, nav a.active {
+      color: #00ccff;
+    }
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    section {
+      display: none;
+      padding: 20px 10px;
+    }
+    section.active {
+      display: block;
+    }
+    .hero {
+      text-align: center;
+      padding: 50px 20px;
+      background: #e0f0ff;
+      border-radius: 8px;
+    }
+    .hero img {
+      max-width: 100%;
+      height: auto;
+      margin-top: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    footer {
+      background-color: #003366;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    @media (max-width: 600px) {
+      .logo {
+        position: static;
+        display: block;
+        margin: 0 auto 10px auto;
+      }
+      main {
+        margin: 20px 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Forex Logo" class="logo" />
+  <h1>Forex Vision - Navigate the Market</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="volunteer.html" class="active">Volunteer</a>
+  </nav>
+</header>
+
+<main>
+    <section id="volunteer" class="active">
+        <h2>Volunteer with Us</h2>
+        <p>We are always looking for passionate individuals to help us grow the Forex Vision community. If you have experience in trading, education, content creation, or community engagement, we'd love to hear from you!</p>
+        <p>You can reach out via email or wait for our volunteer registration form launching soon. Let’s work together to build a strong, informed, and empowered trading community.</p>
+    </section>
+</main>
+
+<footer>
+  <p>&copy; 2025 Forex Vision. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
